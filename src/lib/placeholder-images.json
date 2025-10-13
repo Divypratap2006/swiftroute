@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "bus-delivery",
+      "description": "A modern bus on a city street, representing intercity delivery.",
+      "imageUrl": "https://picsum.photos/seed/bus-delivery/600/400",
+      "imageHint": "city bus"
+    },
+    {
+      "id": "erickshaw-delivery",
+      "description": "An e-rickshaw navigating through a busy urban area, representing intracity delivery.",
+      "imageUrl": "https://picsum.photos/seed/erickshaw-delivery/600/400",
+      "imageHint": "auto rickshaw"
+    }
+  ]
 }
