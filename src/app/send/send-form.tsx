@@ -80,10 +80,10 @@ export function SendForm() {
     defaultValues: {
       deliveryMode: 'Intercity',
       parcelName: '',
-      weightKg: undefined,
-      lengthCm: undefined,
-      widthCm: undefined,
-      heightCm: undefined,
+      weightKg: '' as any,
+      lengthCm: '' as any,
+      widthCm: '' as any,
+      heightCm: '' as any,
       pickupLocation: '',
       dropLocation: '',
     },
@@ -112,7 +112,7 @@ export function SendForm() {
 
   const prevStep = () => {
     if (currentStep > 0) {
-      setCurrentStep((step) => step + 1);
+      setCurrentStep((step) => step - 1);
     }
   };
 
