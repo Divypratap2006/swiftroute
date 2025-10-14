@@ -77,6 +77,16 @@ export function SendForm() {
   const form = useForm<SendParcelForm>({
     resolver: zodResolver(sendParcelSchema),
     mode: 'onChange',
+    defaultValues: {
+      deliveryMode: 'Intercity',
+      parcelName: '',
+      weightKg: undefined,
+      lengthCm: undefined,
+      widthCm: undefined,
+      heightCm: undefined,
+      pickupLocation: '',
+      dropLocation: '',
+    },
   });
 
   const { trigger, getValues, watch } = form;
@@ -102,7 +112,7 @@ export function SendForm() {
 
   const prevStep = () => {
     if (currentStep > 0) {
-      setCurrentStep((step) => step - 1);
+      setCurrentStep((step) => step + 1);
     }
   };
 
